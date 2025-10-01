@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>3D Model</title>
+    <meta name="viewport" content="width=1024, user-scalable=no" />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="src/css/jquery-ui.min.css" />
+    <link rel="stylesheet" href="src/css/model.css" media="all" />
+    <script src="src/js/jquery-1.11.1.min.js"></script>
+    <script src="src/js/jquery-ui.min.js"></script>
+    <script src="src/js/three.min.js"></script>
+    <script src="src/js/Projector.js"></script>
+    <script src="src/js/CanvasRenderer.js"></script>
+    <script src="src/js/TrackballControlsEx.js"></script>
+    <script src="src/js/VRMLLoader.js"></script>
+    <script src="src/js/Detector.js"></script>
+    <script src="src/js/threeWrapper.js"></script>
+    <script src="src/js/model.js"></script>
+    <script src="model/list.js"></script>
+
+    <script src="model/m3d_007_ball.js"></script>
+
+    <script src="model/m3d_007_cut.js"></script>
+
+    <script src="model/m3d_007_fill.js"></script>
+
+    <script src="config.js"></script>
+  </head>
+  <body>
+    <div id="container">
+      <div id="header">
+        <select id="modelName"></select>
+      </div>
+      <div id="modelField"></div>
+      <div id="caption"></div>
+      <div id="controls">
+        <div><input type="button" id="btnCameraReset" value="カメラリセット" /></div>
+        <div><input type="button" id="btnZoomIn" class="zoomButton" value="+" /></div>
+        <div><input type="button" id="btnZoomOut" class="zoomButton" value="-" /></div>
+      </div>
+    </div>
+  </body>
+</html>
